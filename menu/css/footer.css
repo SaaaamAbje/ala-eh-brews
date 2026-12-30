@@ -1,0 +1,39 @@
+.footer-background,
+.footer-divider {
+  position: absolute;
+  top: 2489px;
+  background: #4A3428;
+}
+.footer-background { width: 1443px; height: 263px; left: -2px; }
+.footer-divider    { width: 1382px; height: 196px; left: 21px; border-bottom: 1.5px solid #9E9A9A; }
+
+.footer-brand,
+.footer-heading,
+.footer-text {
+  position: absolute;
+  font-family: 'Times New Roman', serif;
+  font-weight: 400;
+  color: #D9C5B2;
+}
+.footer-brand {
+  width: 214px; height: 39px; left: 21px; top: 2515px;
+  font-size: 32px; line-height: 37px;
+  color: #F7F3ED;
+}
+.footer-heading {
+  width: 121px; height: 28px;
+  font-weight: 700; font-size: 24px; line-height: 28px;
+  color: #F7F3ED;
+}
+.footer-explore-title { left: 591px;  top: 2526px; }
+.footer-visit-title   { left: 1204px; top: 2530px; }
+
+.footer-text      { font-size: 20px; line-height: 28px; }
+.footer-tagline   { width: 214px; height: 17px; left: 21px;   top: 2565px; font-size: 16px; line-height: 18px; }
+.footer-home      { width: 57px;  height: 23px; left: 593px;  top: 2567px; }
+.footer-our-menu  { width: 83px;  height: 28px; left: 591px;  top: 2598px; }
+.footer-contact   { width: 90px;  height: 28px; left: 591px;  top: 2629px; }
+.footer-street    { width: 164px; height: 23px; left: 1204px; top: 2565px; }
+.footer-city      { width: 164px; height: 23px; left: 1204px; top: 2598px; }
+.footer-hours     { width: 205px; height: 23px; left: 1204px; top: 2627px; }
+.footer-copyright { width: 340px; height: 28px; left: 21px;   top: 2708px; }

@@ -1,0 +1,52 @@
+/* Photos */
+.product-image {
+  position: absolute;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+}
+.image-barako    { width: 360px; height: 280px; left: 77px;   top: 525px;  background-image: url('../../assets/barako.png'); }
+.image-latte     { width: 428px; height: 285px; left: 525px;  top: 525px;  background-image: url('../../assets/latte.png'); }
+.image-caramel   { width: 280px; height: 280px; left: 1073px; top: 525px;  background-image: url('../../assets/caramel.png'); }
+.image-mocha     { width: 360px; height: 269px; left: 77px;   top: 1016px; background-image: url('../../assets/mocha.png'); }
+.image-panucha   { width: 398px; height: 270px; left: 525px;  top: 1016px; background-image: url('../../assets/panucha.png'); }
+.image-cold-brew { width: 337px; height: 270px; left: 1016px; top: 1016px; background-image: url('../../assets/cold-brew.png'); }
+.image-muscovado { width: 360px; height: 329px; left: 77px;   top: 1540px; background-image: url('../../assets/muscovado.png'); }
+.image-tsokolate { width: 392px; height: 329px; left: 531px;  top: 1540px; background-image: url('../../assets/tsokolate.png'); }
+.image-mais      { width: 336px; height: 336px; left: 1023px; top: 1540px; background-image: url('../../assets/mais-con-yelo.png'); }
+
+/* Names */
+.product-name {
+  position: absolute;
+  height: 32px;
+  font-family: 'Times New Roman', serif;
+  font-weight: 700; font-size: 24px; line-height: 28px;
+  color: #4A3428;
+}
+.name-barako    { width: 168px; left: 77px;   top: 829px; }
+.name-latte     { width: 113px; left: 525px;  top: 825px; }
+.name-caramel   { width: 143px; left: 1073px; top: 841px; }
+.name-mocha     { width: 232px; left: 77px;   top: 1329px; }
+.name-panucha   { width: 235px; left: 525px;  top: 1317px; }
+.name-cold-brew { width: 270px; left: 1016px; top: 1317px; }
+.name-muscovado { width: 295px; left: 77px;   top: 1913px; }
+.name-tsokolate { width: 295px; left: 531px;  top: 1913px; }
+.name-mais      { width: 323px; left: 1023px; top: 1913px; }
+
+/* Prices */
+.product-price {
+  position: absolute;
+  width: 50px; height: 28px;
+  font-family: 'Times New Roman', serif;
+  font-weight: 400; font-size: 24px; line-height: 28px;
+  color: #000000;
+}
+.price-barako    { width: 38px; left: 77px; top: 873px; }
+.price-latte     { left: 525px;  top: 865px; }
+.price-caramel   { left: 1073px; top: 877px; }
+.price-mocha     { left: 77px;   top: 1368px; }
+.price-panucha   { left: 525px;  top: 1362px; }
+.price-cold-brew { left: 1016px; top: 1362px; }
+.price-muscovado { left: 77px;   top: 1953px; }
+.price-tsokolate { left: 531px;  top: 1953px; }
+.price-mais      { left: 1023px; top: 1951px; }

@@ -1,0 +1,40 @@
+.cta-background {
+  position: absolute;
+  width: 1479px; height: 381px; left: -20px; top: 2108px;
+  background: #B8795B;
+}
+
+.cta-title,
+.cta-text {
+  position: absolute;
+  height: 44px;
+  font-family: 'Times New Roman', serif;
+  font-weight: 400; line-height: 44px;
+  text-align: center;
+}
+.cta-title {
+  width: 554px; left: 443px; top: 2197px;
+  font-size: 40px;
+  color: #FFF8F0;
+}
+.cta-text {
+  width: 392px;
+  font-size: 20px;
+  color: #F3DED0;
+}
+.cta-text-line-1 { left: 525px; top: 2254px; }
+.cta-text-line-2 { left: 528px; top: 2287px; }
+
+.cta-button {
+  position: absolute;
+  width: 170px; height: 48px; left: 639px; top: 2357px;
+  background: #4A3428;
+  border-radius: 10px;
+}
+.cta-button-label {
+  position: absolute;
+  width: 142px; height: 20px; left: 655px; top: 2371px;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700; font-size: 15px; line-height: 20px;
+  color: #FFF8F0;
+}

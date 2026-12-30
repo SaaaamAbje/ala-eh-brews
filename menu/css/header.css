@@ -1,0 +1,44 @@
+.menu-title,
+.menu-subtitle {
+  position: absolute;
+  font-family: 'Times New Roman', serif;
+  font-weight: 400;
+  text-align: center;
+}
+.menu-title {
+  width: 470px; height: 74px; left: 485px; top: 180px;
+  font-size: 64px; line-height: 72px;
+  color: #4A3428;
+}
+.menu-subtitle {
+  width: 526px; height: 30px; left: 457px; top: 262px;
+  font-size: 20px; line-height: 26px;
+  color: #806B5A;
+}
+
+/* Active tab */
+.tab-all {
+  position: absolute;
+  width: 164px; height: 63px; left: 370px; top: 383px;
+}
+.tab-all-background {
+  position: absolute;
+  inset: 0;
+  background: #4A3428;
+  border-radius: 6px;
+}
+
+.tab-label {
+  position: absolute;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700; font-size: 24px; line-height: 20px;
+  text-align: center;
+  color: #806B5A;
+}
+.tab-all-label {
+  height: 26.57px; left: 7.53%; right: 8.22%; top: 18px;
+  color: #FFF8F0;
+}
+.tab-hot       { width: 136px;   height: 24px; left: 562px; top: 401px; }
+.tab-iced      { width: 138px;   height: 24px; left: 746px; top: 401px; }
+.tab-specialty { width: 122.2px; height: 26px; left: 935px; top: 400px; }
