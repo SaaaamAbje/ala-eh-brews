@@ -1,0 +1,29 @@
+.belief-label,
+.belief-title,
+.belief-text {
+  position: absolute;
+  font-family: 'Times New Roman', serif;
+}
+.belief-label {
+  width: 233px; height: 20px; left: 247px; top: 1713px;
+  font-weight: 700; font-size: 24px; line-height: 10px;
+  color: #B8795B;
+}
+.belief-title {
+  width: 561px; height: 122px; left: 83px; top: 1777px;
+  font-weight: 700; font-size: 64px; line-height: 74px;
+  color: #4A3428;
+}
+.belief-text {
+  height: 51px; left: 73px;
+  font-weight: 400; font-size: 24px; line-height: 66px;
+  color: #806B5A;
+}
+.belief-text-1 { width: 581px; top: 1952px; }
+.belief-text-2 { width: 616px; top: 2035px; }
+
+.belief-image {
+  position: absolute;
+  width: 517px; height: 446px; left: 820px; top: 1640px;
+  background: url('../../assets/about-coffee.png') center / cover;
+}
