@@ -1,0 +1,174 @@
+/* Footer */
+
+.footer-background {
+  position: absolute;
+  width: 1443px;
+  height: 263px;
+  left: 0px;
+  top: 1734px;
+  background: #4A3428;
+}
+
+.footer-divider {
+  position: absolute;
+  width: 1382px;
+  height: 196px;
+  left: 23px;
+  top: 1734px;
+  background: #4A3428;
+  border-bottom: 1.5px solid #9E9A9A;
+}
+
+.footer-brand {
+  position: absolute;
+  width: 214px;
+  height: 39px;
+  left: 23px;
+  top: 1760px;
+  font-family: 'Times New Roman', serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 37px;
+  color: #F7F3ED;
+}
+
+.footer-tagline {
+  position: absolute;
+  width: 214px;
+  height: 17px;
+  left: 23px;
+  top: 1810px;
+  font-family: 'Times New Roman', serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 18px;
+  color: #D9C5B2;
+}
+
+.footer-explore-title {
+  position: absolute;
+  width: 121px;
+  height: 28px;
+  left: 593px;
+  top: 1771px;
+  font-family: 'Times New Roman', serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 28px;
+  color: #F7F3ED;
+}
+
+.footer-home {
+  position: absolute;
+  width: 57px;
+  height: 23px;
+  left: 595px;
+  top: 1812px;
+  font-family: 'Times New Roman', serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  color: #D9C5B2;
+}
+
+.footer-our-menu {
+  position: absolute;
+  width: 83px;
+  height: 28px;
+  left: 593px;
+  top: 1843px;
+  font-family: 'Times New Roman', serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  color: #D9C5B2;
+}
+
+.footer-contact {
+  position: absolute;
+  width: 90px;
+  height: 28px;
+  left: 593px;
+  top: 1874px;
+  font-family: 'Times New Roman', serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  color: #D9C5B2;
+}
+
+.footer-visit-title {
+  position: absolute;
+  width: 121px;
+  height: 28px;
+  left: 1206px;
+  top: 1775px;
+  font-family: 'Times New Roman', serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 28px;
+  color: #F7F3ED;
+}
+
+.footer-street {
+  position: absolute;
+  width: 164px;
+  height: 23px;
+  left: 1206px;
+  top: 1810px;
+  font-family: 'Times New Roman', serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  color: #D9C5B2;
+}
+
+.footer-city {
+  position: absolute;
+  width: 164px;
+  height: 23px;
+  left: 1206px;
+  top: 1843px;
+  font-family: 'Times New Roman', serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  color: #D9C5B2;
+}
+
+.footer-hours {
+  position: absolute;
+  width: 205px;
+  height: 23px;
+  left: 1206px;
+  top: 1872px;
+  font-family: 'Times New Roman', serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  color: #D9C5B2;
+}
+
+.footer-copyright {
+  position: absolute;
+  width: 340px;
+  height: 28px;
+  left: 23px;
+  top: 1953px;
+  font-family: 'Times New Roman', serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  color: #D9C5B2;
+}
