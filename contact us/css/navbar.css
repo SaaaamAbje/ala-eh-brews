@@ -1,0 +1,38 @@
+.brand-name {
+  position: absolute;
+  width: 235px; height: 84px; left: 42px; top: 43px;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700; font-size: 29px; line-height: 38px;
+  color: #4A3428;
+}
+
+.brand-logo {
+  position: absolute;
+  width: 82px; height: 82px; left: 85px; top: 20px;
+  background: url('../../assets/logo.png') center / cover;
+}
+
+.nav-link {
+  position: absolute;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600; font-size: 20px; line-height: 26px;
+  color: #4A3428;
+}
+.nav-home    { width: 60px; height: 31px; left: 853px;  top: 69px; }
+.nav-menu    { width: 63px; height: 31px; left: 962px;  top: 69px; }
+.nav-about   { width: 93px; height: 30px; left: 1061px; top: 70px; }
+.nav-contact { width: 85px; height: 30px; left: 1181px; top: 70px; }
+
+.order-button {
+  position: absolute;
+  width: 126px; height: 47px; left: 1287px; top: 62px;
+  background: #4A3428;
+  border-radius: 8px;
+}
+.order-button-label {
+  position: absolute;
+  width: 95px; height: 20px; left: 1302px; top: 75px;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700; font-size: 15px; line-height: 20px;
+  color: #FFFFFF;
+}

@@ -1,0 +1,36 @@
+.info-title,
+.info-text,
+.info-label,
+.info-value {
+  position: absolute;
+  font-family: 'Times New Roman', serif;
+  font-weight: 400;
+  color: #806B5A;
+}
+
+.info-title {
+  width: 262px; height: 57px; left: 42px; top: 474px;
+  font-weight: 700; font-size: 36px; line-height: 66px;
+  color: #4A3428;
+}
+
+.info-text { height: 51px; left: 42px; font-size: 20px; line-height: 66px; }
+.info-text-1 { width: 534px; top: 543px; }
+.info-text-2 { width: 513px; top: 580px; }
+
+.info-label {
+  width: 199px; height: 52px; left: 47px;
+  font-weight: 700; font-size: 24px; line-height: 8px;
+  color: #B8795B;
+}
+.label-email    { top: 684px; }
+.label-phone    { top: 812px; }
+.label-location { top: 950px; }
+
+.info-value {
+  width: 672px; height: 51px; left: 47px;
+  font-size: 24px; line-height: 66px;
+}
+.value-email    { top: 696px; }
+.value-phone    { top: 823px; }
+.value-location { top: 961px; }

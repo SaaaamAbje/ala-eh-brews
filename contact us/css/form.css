@@ -1,0 +1,59 @@
+.form-title,
+.form-label,
+.form-placeholder {
+  position: absolute;
+  font-family: 'Times New Roman', serif;
+}
+
+.form-title {
+  width: 300.38px; height: 65px; left: 842px; top: 466px;
+  font-weight: 700; font-size: 36px; line-height: 66px;
+  color: #4A3428;
+}
+
+.form-label {
+  height: 16px; left: 842px;
+  font-weight: 700; font-size: 14px; line-height: 8px;
+  color: #806B5A;
+}
+.label-name    { width: 199px; height: 52px; top: 554px; }
+.label-address { width: 118px; top: 660px; }
+.label-subject { width: 67px;  left: 846px; top: 773px; }
+.label-message { width: 71px;  top: 886px; }
+
+.form-field {
+  box-sizing: border-box;
+  position: absolute;
+  width: 520px; height: 52px; left: 842px;
+  background: #F7F3ED;
+  border: 1px solid #D9C5B2;
+  border-radius: 6px;
+}
+.field-name    { top: 579px; }
+.field-email   { top: 692px; }
+.field-subject { top: 805px; }
+.field-message { height: 140px; top: 922px; }
+
+.form-placeholder {
+  height: 54px; left: 852px;
+  font-weight: 400; font-size: 16px; line-height: 66px;
+  color: #A8998C;
+}
+.placeholder-name    { width: 147px; top: 571px; }
+.placeholder-email   { width: 164px; top: 684px; }
+.placeholder-subject { width: 164px; top: 797px; }
+.placeholder-message { width: 176px; top: 922px; }
+
+.send-button {
+  position: absolute;
+  width: 180px; height: 52px; left: 847px; top: 1084px;
+  background: #4A3428;
+  border-radius: 6px;
+}
+.send-button-label {
+  position: absolute;
+  width: 105px; height: 20px; left: 889px; top: 1100px;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500; font-size: 15px; line-height: 20px;
+  color: #FFFFFF;
+}

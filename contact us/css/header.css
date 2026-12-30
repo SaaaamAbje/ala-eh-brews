@@ -1,0 +1,24 @@
+.header-background {
+  position: absolute;
+  width: 1350px; height: 386px; left: 42px; top: 0;
+  background: #F7F3ED;
+  border-bottom: 1.5px solid #9E9A9A;
+}
+
+.page-title,
+.page-subtitle {
+  position: absolute;
+  font-family: 'Times New Roman', serif;
+  font-weight: 400;
+  text-align: center;
+}
+.page-title {
+  width: 470px; height: 74px; left: 485px; top: 200px;
+  font-size: 64px; line-height: 72px;
+  color: #4A3428;
+}
+.page-subtitle {
+  width: 601px; height: 30px; left: 419px; top: 283px;
+  font-size: 20px; line-height: 26px;
+  color: #806B5A;
+}
